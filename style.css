@@ -17,7 +17,7 @@
 /* 3. Base Page Styling */
 body {
     background-color: var(--bg-dark);
-    background-image: linear-gradient(rgba(9, 9, 11, 0.25), rgba(9, 9, 11, 0.25)), url('bg.png');
+    background-image: linear-gradient(rgba(9, 9, 11, 0.25), rgba(9, 9, 11, 0.25)), url(bg.png);
     background-size: cover;
     background-position: center;
     background-attachment: fixed; /* Keeps the image still as you scroll */
